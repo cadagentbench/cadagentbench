@@ -1,0 +1,9 @@
+jobs/
+tasks/
+.hf_data/
+__pycache__/
+*.pyc
+ccx/*.tar.xz
+*.egg-info/
+build/
+dist/
